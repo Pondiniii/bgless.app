@@ -1,0 +1,43 @@
+# OS / editor
+.DS_Store
+.idea/
+*.iml
+.vscode/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Rust
+rust-api/target/
+
+# Node / frontend
+frontend-svelte/node_modules/
+frontend-svelte/dist/
+frontend/_app/
+
+# Runtime
+logs/
+run/
+
+# Backups / temporary folders
+frontend_backup_*/
+frontend_tailwind_backup_*/
+frontend_backup_before_svelte_*/
+frontend_tailwind_backup_before_svelte_*/
+
+# Heavy model files
+*.onnx
+
+# Media assets are excluded for now
+static/assets/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.mp4
+
+# Legacy local work dirs (not published)
+depraced/
+frontend-tailwind/
